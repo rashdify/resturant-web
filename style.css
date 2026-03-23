@@ -1,0 +1,245 @@
+/* css reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+/* variables */
+:root {
+    --navbar-height: 90px;
+
+}
+
+/* navbar */
+#navbar {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    /* centers items horizontally */
+    position: relative;
+    height: var(--navbar-height);
+
+}
+
+/* navigation bar:image logo */
+#logo {
+    height: 59px;
+
+    margin: 0px 30px;
+}
+
+#logo img {
+    height: 59px;
+}
+
+
+/* navigation bar:list styling */
+#navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-family: 'baloo bhaijan 2', cursive;
+
+
+}
+
+#navbar::before {
+    content: "";
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    /* puts background behind items */
+    top: 0;
+}
+
+
+#navbar img {
+    display:flex;
+    
+}
+
+#navbar ul li {
+    display: flex;
+    color:none;
+    list-style: none;
+    font-size: 1.3rem;
+}
+
+#navbar ul li a {
+    color: white;
+    text-decoration: none;
+    /* removes underline */
+    font-size: 1.3rem;
+    padding: 8px 12px;
+    transition: 0.3s;
+
+
+}
+
+#navbar ul li a:hover {
+    color: #ffcc00;
+}
+
+/* home section styling */
+
+#home{
+    position:relative;
+    margin:0% ;
+    padding: 0%;
+
+}
+
+#home {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;    
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+
+#home::before {
+    content: "";
+    position: absolute;
+    inset: 0;              
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.4),
+            rgba(0, 0, 0, 0.4)
+        ),
+        url("bg.webp") center/cover no-repeat;
+    z-index: 0;            /* IMPORTANT */
+}
+
+#home > * {
+    position: relative;
+    z-index: 1;            /* keeps text above image */
+}
+
+
+#home h1{
+    color:white;
+    text-align: center;
+    font-size: 'brees serif',serif;
+}
+#home p{
+    color:white;
+    text-align: center;
+    font-size:1.5rem;
+    font-family:'bree serif',serif;
+}
+/* services section styling */
+/* services section styling */
+#services{
+    margin: 34px;
+    display:flex;
+    justify-content: center;
+}
+
+#services .box{
+    border: 2px solid brown;
+    border-radius: 15px;
+    height: 300px;
+    width: 600px;
+}
+
+#services .box img{
+    height: 150px;
+    width: 200px;
+    border: 2px solid;
+    margin: 3px 6px;
+    border-radius: 23px;
+    display: block;
+    padding: 34px;
+}
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    font-family: 'Bree Serif', serif;
+}
+.menu-table {
+    width: 85%;              /* not full width */
+    margin: 30px auto;       /* centers the table */
+    border-collapse: collapse;
+    font-family: 'Bree Serif', serif;
+}
+.menu-table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;   /* keeps rounded corners clean */
+}
+
+ .menu-table {
+    border: 1px solid #ddd;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.menu-table th,
+.menu-table td {
+    border-bottom: 1px solid #ddd;
+}
+
+
+
+#services{}
+
+
+/* utility classes */
+.h-primary{
+    font-size: 3.8rem;
+    padding: 12px;
+
+}
+.h-secondary{
+    font-size: 2.8rem;
+    padding: 12px;
+
+}
+
+.button{
+    padding: 6px 20px;
+    border:2px solid white;
+    background:rgb(128, 99, 99);
+    color:white;
+    margin:17px;
+    font-size:1.5rem;
+    border-radius: 10px;
+    cursor:pointer
+}
+.center{
+    text-align: center;
+}
+/* ABOUT & CONTACT SECTIONS */
+#about, #contact {
+    background-color: #f8f8f8;
+    padding: 50px 0;
+    margin-top: 40px;
+}
+
+#about p, #contact p {
+    color: #333;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: auto;
+    font-family: 'Bree Serif', serif;
+}
+
+/* Contact button spacing */
+#contact .button {
+    margin-top: 20px;
+}
+
+
+
+
+
+
+

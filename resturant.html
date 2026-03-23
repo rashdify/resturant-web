@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first html resturant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&family=Bree+Serif&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="resturant.js">
+</head>
+<style>
+    .services-containerS {
+
+        text-align: center;
+    }
+</style>
+
+<body>
+    <nav id="navbar">
+        <div id="logo">
+            <img src="logo.jpeg" alt="bakery">
+        </div>
+
+
+        <ul>
+            <li class="items"><a href="#home">home</a></li>
+            <li class="items"><a href="#services">services</a></li>
+            <li class="items"><a href="#about">about</a></li>
+            <li class="items"><a href="#contact">contact us</a></li>
+
+
+        </ul>
+    </nav>
+    <section id="home">
+        <h1 class="h-primary">welcome to aisha bakers</h1>
+        <p>Hello ervery one welcome to aisha bakers.<br>
+            On my this web page you can put any order.<br>
+        </p>
+        <button class="button">order now</button>
+    </section>
+    <!-- BAKERY MENU SECTION -->
+    <section id="services-section" class="menu-table-section">
+        <h1 class="h-primary center">Bakery Menu</h1>
+
+        <table class="menu-table">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                    <th>Order</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Chocolate Cake</td>
+                    <td>Rich and moist chocolate sponge with creamy frosting</td>
+                    <td>Rs. 1500</td>
+                    <td><button class="order-btn" data-item="Chocolate Cake">Buy Now</button></td>
+                </tr>
+
+                <tr>
+                    <td>Vanilla Cupcakes (6 pcs)</td>
+                    <td>Soft vanilla cupcakes perfect for tea time</td>
+                    <td>Rs. 600</td>
+                    <td><button class="order-btn" data-item="Vanilla Cupcakes">Buy Now</button></td>
+                </tr>
+
+                <tr>
+                    <td>Butter Croissant</td>
+                    <td>Flaky, freshly baked French-style croissants</td>
+                    <td>Rs. 400</td>
+                    <td><button class="order-btn" data-item="Butter Croissant">Buy Now</button></td>
+                </tr>
+
+                <tr>
+                    <td>Chocolate Chip Cookies (12 pcs)</td>
+                    <td>Crunchy edges with soft chocolate centers</td>
+                    <td>Rs. 500</td>
+                    <td><button class="order-btn" data-item="Cookies">Buy Now</button></td>
+                </tr>
+
+                <tr>
+                    <td>Fresh Bread Loaf</td>
+                    <td>Daily baked soft and fluffy bread</td>
+                    <td>Rs. 250</td>
+                    <td><button class="order-btn" data-item="Bread">Buy Now</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+
+    <!-- ABOUT US SECTION -->
+    <section id="about us" class="services-container">
+        <br>
+        <h1 class="h-primary">About Us</h1>
+
+        <p class="center" style="font-size: 1.3rem; padding: 20px 100px;">
+            Aisha Bakers is a home-based bakery dedicated to delivering fresh,
+            hygienic, and delicious bakery items.
+            <br><br>
+            We specialize in cakes, cookies, pastries, and bread made with love ❤️
+            using high-quality ingredients.
+            <br><br>
+            Customer satisfaction and taste are our top priorities.
+        </p>
+    </section>
+    <!-- CONTACT US SECTION -->
+    <section id="contact" class="services-container">
+        <br>
+        <h1 class="h-primary">Contact Us</h1>
+
+        <p class="center" style="font-size: 1.3rem;">
+            📞 Phone: 03XX-XXXXXXX <br><br>
+            📧 Email: aishabakers@gmail.com <br><br>
+            📍 Location: Khairpur, Pakistan
+        </p>
+
+        <br>
+        <button class="button">Call Now</button>
+    </section>
+
+
+</body>
+
+</html>
